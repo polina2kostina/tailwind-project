@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.hover-background {
+    background: transparent;
+}
+.hover-background:hover {
+   background: linear-gradient(to bottom, #32324D, #1C1C33);
+}
